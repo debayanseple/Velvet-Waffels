@@ -370,11 +370,11 @@ button {
 }
 
 .hero__wordmark {
-  font-family: var(--font-brand);
+  font-family: var(--font-display);
   font-size: clamp(50px, 8.2vw, 108px);
-  font-weight: 700;
+  font-weight: 800;
   line-height: 0.96;
-  letter-spacing: -0.015em;
+  letter-spacing: -0.03em;
   margin: 0;
   color: #FFFDF2;
   text-shadow: 0 8px 28px rgba(0, 0, 0, 0.45);
@@ -485,11 +485,11 @@ button {
 }
 
 .intro-band__title {
-  font-family: var(--font-brand);
+  font-family: var(--font-display);
   font-size: clamp(46px, 6.8vw, 86px);
-  font-weight: 700;
+  font-weight: 800;
   line-height: 1.02;
-  letter-spacing: -0.015em;
+  letter-spacing: -0.03em;
   color: var(--script-accent);
   margin: 0 0 20px;
 }
