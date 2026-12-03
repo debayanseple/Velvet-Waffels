@@ -360,13 +360,44 @@ button {
 }
 
 .hero__eyebrow {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
   font-size: 13px;
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: #FCC50E;
   margin-bottom: 10px;
+}
+
+.veg-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 10px;
+  border-radius: var(--radius-pill);
+  background: #16A34A;
+  color: #FFFFFF;
+  letter-spacing: 0.04em;
+}
+
+.veg-mark--light {
+  border-color: #FFFFFF;
+}
+
+.veg-mark--light::after {
+  background: #FFFFFF;
+}
+
+.veg-inline {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--veg-green);
+  font-weight: 700;
 }
 
 .hero__wordmark {
