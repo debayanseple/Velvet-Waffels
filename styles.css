@@ -1047,24 +1047,56 @@ button {
 .celebrate-photos {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 18px;
+  gap: 24px;
   align-items: start;
+  padding-block: 12px;
 }
 
 .celebrate-card {
-  border-radius: 24px;
+  position: relative;
+  border-radius: 22px;
   border: var(--border-cocoa);
-  overflow: hidden;
-  background: #FFFFFF;
+  background: #FFFDF2;
+  padding: 10px 10px 16px;
   box-shadow: var(--shadow-lift);
-  aspect-ratio: 3 / 4;
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
+  will-change: transform;
 }
 
-.celebrate-card--offset {
+.celebrate-card--left {
+  --tilt: -2.2deg;
+  animation: floatGentle 5.2s ease-in-out infinite;
+}
+
+.celebrate-card--right {
+  --tilt: 2.2deg;
   margin-top: 28px;
+  animation: floatGentle 5.8s ease-in-out -2.6s infinite;
 }
 
-.celebrate-card img {
+.celebrate-card:hover {
+  animation-play-state: paused;
+  transform: translateY(-6px) rotate(0deg) scale(1.02);
+  box-shadow: 0 22px 42px rgba(68, 38, 25, 0.22);
+}
+
+@keyframes floatGentle {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) rotate(var(--tilt, 0deg));
+  }
+  50% {
+    transform: translate3d(0, -8px, 0) rotate(var(--tilt, 0deg));
+  }
+}
+
+.celebrate-card__media {
+  border-radius: 14px;
+  border: 1.5px solid var(--brand-cocoa);
+  overflow: hidden;
+  aspect-ratio: 3 / 3.8;
+}
+
+.celebrate-card__media img {
   width: 100%;
   height: 100%;
   object-fit: cover;
@@ -1072,8 +1104,40 @@ button {
   transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-.celebrate-card:hover img {
+.celebrate-card:hover .celebrate-card__media img {
   transform: scale(1.04);
+}
+
+.celebrate-badge {
+  position: absolute;
+  top: -12px;
+  left: 18px;
+  z-index: 2;
+  padding: 4px 12px;
+  border-radius: var(--radius-pill);
+  background: #FCC50E;
+  color: var(--brand-cocoa);
+  border: var(--border-cocoa);
+  font-size: 12px;
+  font-weight: 800;
+  box-shadow: 0 4px 10px rgba(68, 38, 25, 0.14);
+}
+
+.celebrate-badge--dark {
+  left: auto;
+  right: 18px;
+  background: var(--chocolate-grad);
+  color: #FCC50E;
+}
+
+.celebrate-card__label {
+  display: block;
+  margin-top: 12px;
+  text-align: center;
+  font-family: var(--font-script);
+  font-size: 22px;
+  line-height: 1.1;
+  color: var(--script-accent);
 }
 
 /* ---------- 6. Angled Golden Vibe Check Band ---------- */
@@ -1505,7 +1569,7 @@ button {
     grid-template-columns: 1fr;
   }
 
-  .celebrate-card--offset {
+  .celebrate-card--right {
     margin-top: 0;
   }
 }
@@ -1515,7 +1579,9 @@ button {
     scroll-behavior: auto;
   }
   .marquee__track,
-  .gold-band__stamp {
+  .gold-band__stamp,
+  .celebrate-card--left,
+  .celebrate-card--right {
     animation: none;
   }
   .reveal {
