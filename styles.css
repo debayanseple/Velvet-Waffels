@@ -1645,6 +1645,14 @@ button {
     aspect-ratio: 16 / 10;
   }
 
+  .rating-pill {
+    font-size: clamp(10.5px, 3vw, 12px);
+    padding: 5px 11px;
+    gap: 6px;
+    white-space: nowrap;
+    max-width: 100%;
+  }
+
   .gold-band,
   .vibe-band {
     clip-path: polygon(0 2%, 100% 0, 100% 98%, 0 100%);
