@@ -1579,20 +1579,66 @@ button {
 }
 
 @media (max-width: 767px) {
+  .navbar {
+    top: 10px;
+  }
+
+  .navbar__pill {
+    min-height: 50px;
+    padding: 0 8px 0 10px;
+    gap: 10px;
+  }
+
+  .brand-medallion {
+    width: 48px;
+    height: 48px;
+    margin-block: -4px;
+  }
+
+  .nav-cta {
+    min-height: 34px;
+    padding: 6px 12px;
+    font-size: 12px;
+  }
+
+  .nav-toggle {
+    width: 36px;
+    height: 36px;
+  }
+
+  .btn {
+    min-height: 44px;
+    padding: 10px 16px;
+    font-size: 14px;
+    white-space: nowrap;
+  }
+
   .hero {
     min-height: auto;
-    padding: 104px 0 64px;
+    padding: 88px 0 58px;
     clip-path: polygon(0 0, 100% 0, 100% 96%, 0 100%);
   }
 
   .hero__inner {
-    gap: 22px;
+    gap: 20px;
   }
 
   .hero__card {
     padding: 18px;
     gap: 16px;
     border-radius: 22px;
+  }
+
+  .hero__ctas {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .hero__ctas .btn {
+    width: 100%;
+    padding: 10px 12px;
+    font-size: 13px;
   }
 
   .hero__card-media {
@@ -1602,7 +1648,23 @@ button {
   .gold-band,
   .vibe-band {
     clip-path: polygon(0 2%, 100% 0, 100% 98%, 0 100%);
-    padding: 64px 0;
+    padding: 60px 0;
+  }
+
+  .gold-band__stamp {
+    width: 78px;
+    height: 78px;
+    top: -12px;
+    right: -4px;
+  }
+
+  .gold-band__stamp svg {
+    width: 70px;
+    height: 70px;
+  }
+
+  .gold-band__content .btn {
+    width: 100%;
   }
 
   .pillars-mini {
@@ -1612,6 +1674,32 @@ button {
 
   .pillar-mini {
     padding: 12px;
+  }
+
+  .craving-box {
+    padding: 18px;
+    gap: 16px;
+    border-radius: 20px;
+  }
+
+  .craving-pill,
+  .filter-tab {
+    min-height: 34px;
+    padding: 6px 12px;
+    font-size: 12px;
+  }
+
+  .craving-result {
+    padding: 14px 16px;
+  }
+
+  .craving-result__foot {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .craving-result__foot .btn {
+    width: 100%;
   }
 
   .menu-grid {
@@ -1667,6 +1755,18 @@ button {
     font-size: 11px;
   }
 
+  .celebrate-actions {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .celebrate-actions .btn {
+    width: 100%;
+    padding: 10px 10px;
+    font-size: 13px;
+  }
+
   .celebrate-photos {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 12px;
@@ -1715,12 +1815,33 @@ button {
   }
 
   .visit-card {
-    padding: 20px;
+    padding: 18px;
     border-radius: 20px;
+  }
+
+  .visit-actions {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .visit-actions .btn {
+    width: 100%;
+    padding: 10px 10px;
+    font-size: 13px;
   }
 
   .visit-showcase {
     border-radius: 20px;
+  }
+
+  .visit-showcase__map,
+  .visit-showcase__map iframe {
+    min-height: 240px;
+  }
+
+  .visit-showcase__bar .btn {
+    width: 100%;
   }
 }
 
