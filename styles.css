@@ -377,19 +377,16 @@ button {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  padding: 3px 10px;
-  border-radius: var(--radius-pill);
-  background: #16A34A;
-  color: #FFFFFF;
-  letter-spacing: 0.04em;
+  color: #4ADE80;
+  letter-spacing: 0.06em;
 }
 
 .veg-mark--light {
-  border-color: #FFFFFF;
+  border-color: #4ADE80;
 }
 
 .veg-mark--light::after {
-  background: #FFFFFF;
+  background: #4ADE80;
 }
 
 .veg-inline {
