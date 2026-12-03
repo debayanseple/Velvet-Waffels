@@ -159,7 +159,7 @@
       anchor.addEventListener('click', (e) => {
         const id = anchor.getAttribute('href');
         if (!id || id === '#') return;
-        const target = document.querySelector(id);
+        const target = document.getElementById(id.slice(1));
         if (!target) return;
         e.preventDefault();
         const top = target.getBoundingClientRect().top + window.scrollY - 94;
